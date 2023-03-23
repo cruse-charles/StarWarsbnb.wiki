@@ -9,7 +9,7 @@
 ## 3. Production README (1 day)
 * Create and upload README doc
 
-## 4. Listings (3 days)
+## 4. Listings (2 days)
 * Users will be able to see a list of locations that are in a card format displaying key information of the listing
 * Users will be able to scroll down through the listings to render new listings without the page refreshing
 * Users will be able to favorite and unfavorite listings onto a personal list of favorited listings
@@ -21,6 +21,6 @@
 ## 6. Locations (2 days)
 * Listings will appear at locations on a Google Maps section that will be clickable, displaying key information
 
-## 7. Reviews (2 days)
+## 7. Reviews (1 days)
 * Users will be able create reviews for listings, and then edit and delete their reviews
 * A review will appear on the Listing's show page
