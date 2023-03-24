@@ -9,6 +9,11 @@ Database Schema
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, unique, indexed |
 |                   |               |                           |
+* indexed on id
+* indexed on username
+* indexed on email
+* has_many reservations
+* has_many reviews
 
 
 ## `Listings`
@@ -21,6 +26,11 @@ Database Schema
 | `created_at`    | datetime       | not null              |
 | `updated_at`    | datetime       | not null              |
 
+* indexed on `id`
+* indexed on `title`
+* `has_many reviews`
+
+
 ## `Reservations`
 | **column name** | **data type**  | **details**                    |
 |-----------------|----------------|--------------------------------|
@@ -31,6 +41,14 @@ Database Schema
 | `end_date`      | datetime       | not null                       |
 | `created_at`    | datetime       | not null                       |
 | `updated_at`    | datetime       | not null                       |
+* indexed on `id`
+* indexed on `listing_id`
+* indexed on `user_id`
+* `listing_id` references `Listings`
+* `user_id` references `Users`
+* `belongs_to User`
+
+
 
 
 ## `Reviews`
@@ -47,3 +65,11 @@ Database Schema
 | `body`          | text           | not null                       |
 | `created_at`    | datetime       | not null                       |
 | `updated_at`    | datetime       | not null                       |
+
+* indexed on `id`
+* indexed on `listing_id`
+* indexed on `user_id`
+* `listing_id` references `Listings`
+* `user_id` referencnes `Users`
+* `belongs_to Listing`
+* `belongs_to User`
