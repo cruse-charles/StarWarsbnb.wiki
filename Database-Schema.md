@@ -9,11 +9,11 @@ Database Schema
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, unique, indexed |
 |                   |               |                           |
-* indexed on id
-* indexed on username
-* indexed on email
-* has_many reservations
-* has_many reviews
+* indexed on `id`
+* indexed on `username`
+* indexed on `email`
+* `has_many reservations`
+* `has_many reviews`
 
 
 ## `Listings`
