@@ -1,1 +1,8 @@
-Sample State
+```js
+{
+entities: {
+
+}
+}
+
+```
