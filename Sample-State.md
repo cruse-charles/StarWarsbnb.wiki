@@ -4,8 +4,8 @@
         users:{
             1: {
                 id: 1,
-                username: person1,
-                email: person@aa.com,
+                username: "person1",
+                email: "person@aa.com",
                 password_digest: xxxxxxxx,
                 session_token: xxxxxxxx
             }
@@ -13,9 +13,9 @@
         listings:{
             1: {
                 id: 1,
-                title: house1,
-                address: xxxxxxx,
-                description: xxxxx
+                title: "house1",
+                address: "xxxxxxx",
+                description: "xxxxx"
             }
         },
         reservations: {
@@ -37,10 +37,9 @@
                 accuracy: 5,
                 location: 5,
                 value: 5,
-                body: text
+                body: "text"
             }
         },
         }
     }
-
 ```
