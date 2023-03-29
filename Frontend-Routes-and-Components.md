@@ -9,10 +9,18 @@
     * `UserShow`
 * `/profile/edit`
     * `UserEdit`
-* `/lilsting/show`
+* `/listings/show`
     * `ListingShow`
-* ``
-* ``
-* ``
-* ``
+    * `ReviewShow`
+* `/listings/reviews`
+    * `ReviewShow`
+* `/reservations/new`
+    * `ReservationsForm`
+* `/reservations/index`
+    * `ReservationsIndex`
+* `/reservations/id/edit`
+    * `ReservationsEdit`
+* `/reservations/id`
+    * `ReservationsShow`
+
 * ``
