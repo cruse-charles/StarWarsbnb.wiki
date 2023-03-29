@@ -1,7 +1,18 @@
 * `/`
     * `Splash`
+    * `ListingsIndex`
 * `/login`
-    * ``
+    * `SessionForm`
+* `/signup`
+    * `Sessionform`
+* `/profile`
+    * `UserShow`
+* `/profile/edit`
+    * `UserEdit`
+* `/lilsting/show`
+    * `ListingShow`
+* ``
+* ``
 * ``
 * ``
 * ``
