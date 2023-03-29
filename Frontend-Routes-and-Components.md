@@ -22,5 +22,3 @@
     * `ReservationsEdit`
 * `/reservations/id`
     * `ReservationsShow`
-
-* ``
