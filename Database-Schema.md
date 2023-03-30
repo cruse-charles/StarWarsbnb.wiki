@@ -1,7 +1,7 @@
 Database Schema
 
 ## `users`
-| **column_name**   | **data type** | **details**               |
+| **column_name**   | **data_type** | **details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | bigint        | not null, primary key     |
 | `username`        | string        | not null, unique, indexed |
@@ -17,7 +17,7 @@ Database Schema
 
 
 ## `listings`
-| **column name** | **data type**  | **details**           |
+| **column_name** | **data_type**  | **details**           |
 |-----------------|----------------|-----------------------|
 | `id`            | bigint         | not null, primary key |
 | `title`         | string         | not null, indexed     |
@@ -32,7 +32,7 @@ Database Schema
 
 
 ## `reservations`
-| **column name** | **data type**  | **details**                    |
+| **column_name** | **data_type**  | **details**                    |
 |-----------------|----------------|--------------------------------|
 | `id`            | bigint         | not null, primary key          |
 | `listing_id`    | bigint         | not null, foreign key, indexed |
@@ -53,7 +53,7 @@ Database Schema
 
 
 ## `reviews`
-| **column name** | **data type**  | **details**                    |
+| **column_name** | **data_type**  | **details**                    |
 |-----------------|----------------|--------------------------------|
 | `id`            | bigint         | not null, primary key          |
 | `listing_id`    | bigint         | not null, foreign key, indexed |
