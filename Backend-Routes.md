@@ -18,9 +18,9 @@
 * `Get /api/listings/:id` - returns a single listing
 
 ## reservations
-* `Post /api/users/id/reservations/:id` - creates a reservation
-* `Patch /api/users/id/reservations/:id` - edits a reservation
-* `Delete /api/users/id/reservations/:id` - deletes a reservation
+* `Post /api/reservations/:reservationId` - creates a reservation
+* `Patch /api/reservations/:reservationId` - edits a reservation
+* `Delete /api/reservations/:reservationId` - deletes a reservation
 
 ## reviews
 * `Post /api/listings/id/reviews` - creates a review
