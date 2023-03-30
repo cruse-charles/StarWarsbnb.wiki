@@ -5,20 +5,19 @@
     * `SessionForm`
 * `/signup`
     * `Sessionform`
-* `/profile`
+* `/profile/:userId`
     * `UserShow`
-* `/profile/edit`
+    * `ReservationsIndex`
+* `/profile/:userId/edit`
     * `UserEdit`
-* `/listings/show`
+* `/listings/:listingId`
     * `ListingShow`
-    * `ReviewShow`
-* `/listings/reviews`
+    * `ReviewIndex`
+* `/listings/:listingId/review/:reviewId`
     * `ReviewShow`
 * `/reservations/new`
     * `ReservationsForm`
-* `/reservations/index`
-    * `ReservationsIndex`
-* `/reservations/id/edit`
-    * `ReservationsEdit`
-* `/reservations/id`
+* `/reservations/:reservationsId`
     * `ReservationsShow`
+* `/reservations/:reservationsId/edit`
+    * `ReservationsEdit`
