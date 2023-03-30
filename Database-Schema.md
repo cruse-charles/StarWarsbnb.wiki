@@ -1,7 +1,7 @@
 Database Schema
 
 ## `users`
-| **column_name**   | **data_type** | **details**               |
+| **column name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | bigint        | not null, primary key     |
 | `username`        | string        | not null, unique, indexed |
@@ -17,7 +17,7 @@ Database Schema
 
 
 ## `listings`
-| **column_name** | **data_type**  | **details**           |
+| **column name** | **data type**  | **details**           |
 |-----------------|----------------|-----------------------|
 | `id`            | bigint         | not null, primary key |
 | `title`         | string         | not null, indexed     |
@@ -32,7 +32,7 @@ Database Schema
 
 
 ## `reservations`
-| **column_name** | **data_type**  | **details**                    |
+| **column name** | **data type**  | **details**                    |
 |-----------------|----------------|--------------------------------|
 | `id`            | bigint         | not null, primary key          |
 | `listing_id`    | bigint         | not null, foreign key, indexed |
@@ -53,13 +53,13 @@ Database Schema
 
 
 ## `reviews`
-| **column_name** | **data_type**  | **details**                    |
+| **column name** | **data type**  | **details**                    |
 |-----------------|----------------|--------------------------------|
 | `id`            | bigint         | not null, primary key          |
 | `listing_id`    | bigint         | not null, foreign key, indexed |
 | `user_id`       | bigint         | not null, foreign key, indexed |
 | `cleanliness`   | integer        | not null                       |
-| `check-in`      | integer        | not null                       |
+| `check_in`      | integer        | not null                       |
 | `accuracy`      | integer        | not null                       |
 | `location`      | integer        | not null                       |
 | `value`         | integer        | not null                       |
