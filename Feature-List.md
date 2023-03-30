@@ -22,7 +22,7 @@ StarWarsbnb is an Airbnb clone with a StarWars theme added. This website allows 
 * Users can update and delete their reservations as needed
 
 ## 6. Locations (2 days)
-* Listings will appear at locations on a Google Maps section that will be clickable, displaying listing title and price per night
+* Listings will appear at locations on a Google Maps section that will be clickable, displaying listing title and price per night. Clicking on this display will then redirect the user to the Listing's show page.
 
 ## 7. Reviews (1 days)
 * Users will be able create reviews for listings
