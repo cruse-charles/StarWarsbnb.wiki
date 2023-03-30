@@ -39,7 +39,17 @@
                 value: 5,
                 body: "text"
             }
-        },
         }
-    }
+    },
+    ui: {
+        loading: true/false,
+        modal: true/false
+    },
+    errors: {
+        login: ["Incorrect credentials"],
+        reviewForm: ["Review cannot be blank"]
+    },
+    session: { currentUserId: XX }
+}
+
 ```
