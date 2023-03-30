@@ -1,6 +1,6 @@
 Database Schema
 
-## `Users`
+## `users`
 | **column_name**   | **data type** | **details**               |
 |-------------------|---------------|---------------------------|
 | `id`              | bigint        | not null, primary key     |
@@ -16,7 +16,7 @@ Database Schema
 * `has_many reviews`
 
 
-## `Listings`
+## `listings`
 | **column name** | **data type**  | **details**           |
 |-----------------|----------------|-----------------------|
 | `id`            | bigint         | not null, primary key |
@@ -31,7 +31,7 @@ Database Schema
 * `has_many reviews`
 
 
-## `Reservations`
+## `reservations`
 | **column name** | **data type**  | **details**                    |
 |-----------------|----------------|--------------------------------|
 | `id`            | bigint         | not null, primary key          |
@@ -41,17 +41,18 @@ Database Schema
 | `end_date`      | datetime       | not null                       |
 | `created_at`    | datetime       | not null                       |
 | `updated_at`    | datetime       | not null                       |
+
 * indexed on `id`
 * indexed on `listing_id`
 * indexed on `user_id`
-* `listing_id` references `Listings`
-* `user_id` references `Users`
-* `belongs_to User`
+* `listing_id` references `listings`
+* `user_id` references `users`
+* `belongs_to user`
 
 
 
 
-## `Reviews`
+## `reviews`
 | **column name** | **data type**  | **details**                    |
 |-----------------|----------------|--------------------------------|
 | `id`            | bigint         | not null, primary key          |
@@ -69,7 +70,7 @@ Database Schema
 * indexed on `id`
 * indexed on `listing_id`
 * indexed on `user_id`
-* `listing_id` references `Listings`
-* `user_id` referencnes `Users`
-* `belongs_to Listing`
-* `belongs_to User`
+* `listing_id` references `listings`
+* `user_id` referencnes `users`
+* `belongs_to listing`
+* `belongs_to user`
