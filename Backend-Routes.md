@@ -15,7 +15,7 @@
 
 ## listings
 * `Get /api/listings` - returns all listings (filtered by data/params)
-* `Get /api/listings/:Listing_id` - returns a single listing
+* `Get /api/listings/:listing_id` - returns a single listing
 
 ## reservations
 * `Post /api/reservations/` - creates a reservation
