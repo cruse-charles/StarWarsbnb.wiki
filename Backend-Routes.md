@@ -4,7 +4,7 @@
 # API Endpoints
 
 ## users
-* `Get /api/users/:userId` - returns user profile page information (reservations, reviews)
+* `Get /api/users/:user_id` - returns user profile page information (reservations, reviews)
 * `Post /api/users` - Sign up
 
 
@@ -15,14 +15,14 @@
 
 ## listings
 * `Get /api/listings` - returns all listings (filtered by data/params)
-* `Get /api/listings/:ListingId` - returns a single listing
+* `Get /api/listings/:Listing_id` - returns a single listing
 
 ## reservations
-* `Post /api/reservations/:reservationId` - creates a reservation
-* `Patch /api/reservations/:reservationId` - edits a reservation
-* `Delete /api/reservations/:reservationId` - deletes a reservation
+* `Post /api/reservations/` - creates a reservation
+* `Patch /api/reservations/:reservation_id` - edits a reservation
+* `Delete /api/reservations/:reservation_id` - deletes a reservation
 
 ## reviews
 * `Post /api/listings/id/reviews` - creates a review
-* `Patch /api/listings/id/reviews/:reviewId` - edits a review
-* `Delete /api/listings/id/reviews/:reviewId` - removes a review
+* `Patch /api/listings/id/reviews/:review_id` - edits a review
+* `Delete /api/listings/id/reviews/:review_id` - removes a review
