@@ -8,7 +8,7 @@ Database Schema
 | `email`           | string        | not null, unique, indexed |
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, unique, indexed |
-|                   |               |                           |
+
 * indexed on `id`
 * indexed on `username`
 * indexed on `email`
