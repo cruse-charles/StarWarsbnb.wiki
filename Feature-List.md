@@ -1,4 +1,4 @@
-StarWarsbnb is an Airbnb clone with a StarWars theme added. This website allows users to search through housing listings in an area they choose and filter through the listings to find their desired housing property for a temporary stay. Users can also write reviews for these listings after completing their stay.
+StarWarsbnb is an Airbnb clone with a StarWars theme added. This website allows users to search through housing listings in an area they choose and filter through the listings to find their desired housing property for a temporary stay. Users can also write reviews for these listings.
 
 ## 1. Hosting on Render (1 day)
 * Host site on Render
